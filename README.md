@@ -7,8 +7,8 @@ Este repositorio tiene el desarroldel trabajo final grupal que consiste en anali
 
 ## 🔗 Enlaces de Entregables (Despliegue Web)
 
-* **Informe de Proyecto** – 
-* **Aplicación Web en Streamlit** – 
+* **Informe de Proyecto** – https://dresnov.github.io/Dise-o-de-Combos-Promocionales-y-Venta-Cruzada-Cross-Selling-/PROTOCOLO/Taller_Grupo4_Combos_CrossSelling.html
+* **Aplicación Web en Streamlit** – https://gus7bd2vfcpt4mpvhvqfgr.streamlit.app/
 * **Repositorio Colaborativo** – https://github.com/Dresnov/Dise-o-de-Combos-Promocionales-y-Venta-Cruzada-Cross-Selling-
 
 ---
