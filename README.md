@@ -1,6 +1,45 @@
-# Tarea 3 Taller Práctico Integrado: Analítica Académica con SQL, Extracción de Datos y Flujos Text-to-SQL
+# 🛒 Trabajo Final Grupal: Bases de Datos NoSQL y Machine Learning con MongoDB Atlas
+**Especialización en Ciencia de Datos**
 
-Ejercicio de exploración de base de datos académica como ejercicipara la materia de ciencia de datos y toma de decisiones para  la especialización en IA. Que contempla la exploración de una base de datos relacionada, exploración desde DBCO, elaboración de consultas SQL, visualización de datos y construcción de flujos Text-to-SQL.
+Este repositorio tiene el desarroldel trabajo final grupal que consiste en analizar el estancamiento de un ticket promedio por orado: el comercio electrónico no recomienda con base en la afinidad real de canasta y arma paquetes por intuición. Se desarrolla un modelo de Machine Learning en Python sobre la base de datos `ecommerce_taller`, así como el despliegue web de los entregables en **GitHub Pages** y **Streamlit**.
 
-## 🌐 Ver reporte interactivo (HTML)
-* [TAREA_3](https://joserojas07-bit.github.io/IA-CienciaDatos2026-2/TAREA_3_SQL/PROTOCOLO/Taller_SQL_IA_Antigravity.html)
+---
+
+## 🔗 Enlaces de Entregables (Despliegue Web)
+
+* **Informe de Proyecto** – 
+* **Aplicación Web en Streamlit** – 
+* **Repositorio Colaborativo** – https://github.com/Dresnov/Dise-o-de-Combos-Promocionales-y-Venta-Cruzada-Cross-Selling-
+
+---
+
+## 👥 Integrantes del Grupo 4
+
+* **[Nombre Completo Integrante 1]** – CODIGO:
+* **[Nombre Completo Integrante 2]** – CODIGO:
+* **[Jose Daniel Rojas Verbel]** – CODIGO: 202624475
+
+---
+
+## 📁 Estructura del Repositorio
+
+```text
+├── DOCUMENTACION/                      
+│   └── 6_Proyectos_Decision_No_Supervisado_MongoDB (1).pdf
+├── PROTOCOLO/                      
+│   ├── Taller_Grupo4_Combos_CrossSelling.html  
+│   ├── Taller_Grupo4_Combos_CrossSelling.ipynb    
+│   ├── bundle_logic.py        
+│   ├── app.py          
+│   ├── requeriments.txt  
+│   └── artefacto_combos.joblib
+└── README.md                        # Documentación principal del repositorio
+```
+
+---
+
+## 📋 Requisitos Previos
+
+1. **Editor de código:** Tener instalado **Antigravity IDE** (o Visual Studio Code).
+2. **Extensión de MongoDB:** Instalar **MongoDB for VS Code** (`mongodb.mongodb-vscode`) desde la pestaña de extensiones (`Ctrl + Shift + X`).
+3. **Entorno de Python y Jupyter:** Contar con Python 3.9+ y la extensión de **Jupyter** instalada en el editor, junto con las librerías necesarias para los notebooks y l
