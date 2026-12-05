@@ -16,7 +16,7 @@ Este repositorio tiene el desarroldel trabajo final grupal que consiste en anali
 ## 👥 Integrantes del Grupo 4
 
 * **[Nombre Completo Integrante 1]** – CODIGO:
-* **[Nombre Completo Integrante 2]** – CODIGO:
+* **[Manuel Andres Novoa Cotame]** – CODIGO: 202624615
 * **[Jose Daniel Rojas Verbel]** – CODIGO: 202624475
 
 ---
