@@ -1,3 +1,4 @@
+import os
 import joblib
 import pandas as pd
 import streamlit as st
@@ -9,7 +10,9 @@ st.set_page_config(page_title="Bundle Builder - Grupo 4", page_icon="🛒", layo
 
 @st.cache_resource
 def cargar():
-    return joblib.load("artefacto_combos.joblib")
+    ruta_actual = os.path.dirname(os.path.abspath(__file__))
+    ruta_artefacto = os.path.join(ruta_actual, "artefacto_combos.joblib")
+    return joblib.load(ruta_artefacto)
 
 
 art = cargar()
