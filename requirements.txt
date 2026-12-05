@@ -1,0 +1,11 @@
+streamlit
+pymongo
+dnspython
+pandas
+numpy
+scipy
+scikit-learn
+mlxtend
+joblib
+matplotlib
+seaborn
